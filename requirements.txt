@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+streamlit
+scikit-learn
+xgboost
+pandas
+numpy
+joblib
+pyshark
+scapy
+requests
+matplotlib
+seaborn
